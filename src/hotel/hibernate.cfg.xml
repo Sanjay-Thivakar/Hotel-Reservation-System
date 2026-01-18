@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="connection.driver_class">oracle.jdbc.driver.OracleDriver</property>
+        
+        <property name="connection.url">jdbc:oracle:thin:@10.17.162.107:1521/xepdb1</property>
+        <property name="connection.username">SYSTEM</property> 
+        <property name="connection.password">SAN@JO</property> 
+        
+        <property name="dialect">org.hibernate.dialect.Oracle12cDialect</property>
+
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <mapping class="hotel.Room"/>
+        <mapping class="hotel.Guest"/>
+        <mapping class="hotel.Booking"/>
+
+    </session-factory>
+</hibernate-configuration>

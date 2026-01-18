@@ -1,0 +1,7 @@
+
+
+out/
+javafx-sdk-25/
+*.class
+.idea/
+*.log
